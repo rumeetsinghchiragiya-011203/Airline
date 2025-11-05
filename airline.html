@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Airline System</title>
+    <link rel="stylesheet" href="airlineCss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">SmartAir
+            <img src="" alt="" srcset="">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Flights</a></li>
+            <li><a href="#">Bookings</a></li>
+            <li><a href="#">User</a></li>
+        </ul>
+        <div class="search-box">
+            <input type="text" placeholder="Search flights..." />
+            <button>Search</button>
+        </div>
+        <div class="menu-toggle">&#9776;</div>
+    </nav>
+    <div class="container">
+        <header class="hero">
+            <h1>Welcome to Smart Airline System</h1>
+            <p>Your journey begins here. Book flights, manage bookings, and view your travel history with ease.</p>
+            <button class="btn1" id="btn1" type="button">Create account</button>
+            <div id="formContainer"></div>
+        </header>
+    </div>
+    <section class="flight-card">
+        <div class="flight-section from">
+            <label for="fromCity">From</label>
+            <input type="text" id="fromCity" placeholder="Enter city (e.g. Delhi)" value="Delhi">
+            <small id="fromCode">DEL, Delhi Airport India</small>
+        </div>
+        <div class="flight-exchange" id="swapBtn">
+            <span>&#8646;</span>
+        </div>
+        <div class="flight-section to">
+            <label for="toCity">To</label>
+            <input type="text" id="toCity" placeholder="Enter city (e.g. Bengaluru)" value="Bengaluru">
+            <small id="toCode">BLR, Bengaluru International Airport</small>
+        </div>
+        <div class="flight-section departure">
+            <label for="departureDate">Departure</label>
+            <input type="date" id="departureDate" value="2025-09-20">
+            <small id="dayName">Saturday</small>
+        </div>
+        <div class="flight-search">
+            <button id="searchFlightsBtn">Search Flights</button>
+        </div>
+    </section>
+    <section class="features">
+        <div class="f1">
+            <h2>Book Flights</h2>
+            <p>Search and book flights to your favorite destinations with just a few clicks.</p>
+        </div>
+        <div class="f2">
+            <h2>Manage Bookings</h2>
+            <p>View and modify your existing bookings easily from your account.</p>
+        </div>
+        <div class="f3">
+            <h2>Travel History</h2>
+            <p>Keep track of your past trips and view detailed itineraries.</p>
+        </div>
+    </section>
+    <section>
+        <div class="div">
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Help Center</a></li>
+            </ul>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2024 Smart Airline System. All rights reserved.</p>
+    </footer>
+    <script src="airlineJs.js"></script>
+</body>
+
+</html>
